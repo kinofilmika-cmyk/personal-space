@@ -1,0 +1,1 @@
+{"name": "Life Space", "short_name": "Life Space", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#F3F4FA", "theme_color": "#9B85BF", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
